@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/opus) 中作为 `opus` feature 统一维护（`import mcpplibs.mwrap.opus;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # opus
 
 > Opus 音频——libopus 编解码器、opusfile 读取库与 libogg 容器——以 C++23 模块使用。
