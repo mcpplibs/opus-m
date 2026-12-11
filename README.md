@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/opus) as the `opus` feature (`import mcpplibs.mwrap.opus;`). This repository and its published packages stay as they are and get no new releases.
+
 # opus
 
 > Opus audio — the libopus codec, the opusfile reader and the libogg container — through C++23 modules.
